@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Examen 5</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body id="body" class="bg-gray-100 text-gray-900 transition-colors duration-300">
+
+  <!-- HEADER -->
+  <header class="flex justify-between items-center p-4 bg-orange-600 text-white shadow-md">
+
+    <h1 class="text-2xl font-bold">🍔 MealDB CONSUMIR API REST</h1>
+
+    <!-- SOLO 2 BOTONES (como pide el enunciado) -->
+    <div class="flex gap-2">
+
+      <!-- 1. TEMA -->
+      <button id="themeBtn"
+        class="px-4 py-2 bg-orange-700 rounded-lg hover:bg-orange-800 transition">
+        🌙 Noche / ☀️ Dia
+      </button>
+
+      <!-- 2. CAMBIAR VISTA (lista / galería) -->
+      <button id="viewBtn"
+        class="px-4 py-2 bg-orange-700 rounded-lg hover:bg-orange-800 transition">
+        📋 Lista / 🖼️ Galería
+      </button>
+
+    </div>
+  </header>
+
+  <!-- NAV A-Z -->
+  <nav class="p-4 bg-white shadow flex flex-wrap gap-2 justify-center">
+    <div id="alphabet" class="flex flex-wrap gap-2 text-sm font-semibold"></div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="p-6">
+
+    <section id="results"
+      class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    </section>
+
+  </main>
+
+  <!-- DIALOG -->
+  <dialog id="mealDialog" class="rounded-xl p-6 max-w-2xl w-full shadow-xl">
+    <div id="dialogContent"></div>
+
+    <div class="mt-4 text-right">
+      <button id="closeDialog"
+        class="px-4 py-2 bg-red-500 text-white rounded-lg hover:bg-red-600">
+        Cerrar
+      </button>
+    </div>
+  </dialog>
+
+  <footer class="text-center p-4 text-gray-500 text-sm">
+    TheMealDB Explorer - Proyecto API
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
