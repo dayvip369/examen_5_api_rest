@@ -25,13 +25,14 @@ A web application that allows users to explore a variety of meals and discover r
 
 ## 📸 Screenshots
 
-<img width="1366" height="2432" alt="imagen" src="https://github.com/user-attachments/assets/8a7a77e9-c53a-4d5c-91af-a63161013071" />
+<img width="1366" height="621" alt="imagen" src="https://github.com/user-attachments/assets/5e980da5-fa01-46c4-8bb9-d1d4347d2673" />
 
-<img width="1366" height="4860" alt="imagen" src="https://github.com/user-attachments/assets/8f09f707-0df8-40c9-b153-e8326f5467ff" />
 
-<img width="1366" height="1144" alt="imagen" src="https://github.com/user-attachments/assets/2dbf0d50-ab0b-4289-9288-5ebd766d6ca0" />
+<img width="1366" height="621" alt="imagen" src="https://github.com/user-attachments/assets/a0e17436-cf42-474f-9fc7-5564f3316348" />
 
-<img width="1366" height="2430" alt="imagen" src="https://github.com/user-attachments/assets/5f925361-e894-4df0-9a85-ecdf1393060d" />
+
+<img width="1366" height="621" alt="imagen" src="https://github.com/user-attachments/assets/32968e27-7836-4fd5-845e-836b9f2571c5" />
+
 
 
 ## 🚀 Installation
